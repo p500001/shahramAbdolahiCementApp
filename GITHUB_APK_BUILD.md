@@ -52,3 +52,8 @@ git push -u origin main
 1. پوشه `.github` واقعاً در Repository آپلود شده باشد.
 2. فایل‌های `settings.gradle.kts`، `build.gradle.kts` و پوشه `app` در ریشه Repository باشند.
 3. در تب `Actions`، خطای دقیق مرحله Build را باز کنید و متن خطا را بررسی کنید.
+
+
+## رفع خطای platforms;android-37
+
+در نسخه اصلاح‌شده، `compileSdk` و `targetSdk` روی 36 تنظیم شده‌اند و Workflow نیز بسته `platforms;android-36` را نصب می‌کند. اگر در Actions خطای `Failed to find package platforms;android-37` دیدید، مطمئن شوید همین نسخه جدید ZIP را آپلود کرده‌اید.
