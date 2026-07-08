@@ -34,11 +34,11 @@ jobs:
       - name: Install required Android SDK packages
         run: |
           SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
           "$SDKMANAGER" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Build Debug APK and unsigned Release APK
-        run: gradle --no-daemon :app:assembleDebug :app:assembleRelease
+        run: gradle --no-daemon :app:assembleDebug :app:assembleRelease --stacktrace
 
       - name: List APK outputs
         run: find app/build/outputs/apk -name "*.apk" -type f -print
