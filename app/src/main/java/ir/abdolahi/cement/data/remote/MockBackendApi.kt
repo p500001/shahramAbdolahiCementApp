@@ -269,7 +269,7 @@ class MockBackendApi : AbdolahiBackendApi {
         val cleaned = input
             .replace(Regex("(?i)(رقیب|فروشنده|بازار سیمان شرق|پخش مصالح شهر)"), "")
             .replace("  ", " ")
-        val price = Regex("[۰-۹0-9][۰-۹0-9,٬٫.\s]*(تومان|ریال)?").find(cleaned)?.value?.trim()
+        val price = Regex("[۰-۹0-9][۰-۹0-9,٬٫.\\s]*(تومان|ریال)?").find(cleaned)?.value?.trim()
         val priceLine = if (price.isNullOrBlank()) "قیمت: قابل استعلام و ویرایش" else "قیمت پیشنهادی: $price — قابل ویرایش"
         val product = when {
             cleaned.contains("فله") -> "سیمان فله و مصالح ساختمانی"

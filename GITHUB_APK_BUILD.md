@@ -57,3 +57,13 @@ git push -u origin main
 ## رفع خطای platforms;android-37
 
 در نسخه اصلاح‌شده، `compileSdk` و `targetSdk` روی 36 تنظیم شده‌اند و Workflow نیز بسته `platforms;android-36` را نصب می‌کند. اگر در Actions خطای `Failed to find package platforms;android-37` دیدید، مطمئن شوید همین نسخه جدید ZIP را آپلود کرده‌اید.
+
+## رفع خطای Kotlin Android Plugin در AGP 9
+
+اگر خطای زیر را دیدید:
+
+```text
+The 'org.jetbrains.kotlin.android' plugin is no longer required for Kotlin support since AGP 9.0.
+```
+
+این ZIP اصلاح شده را آپلود کنید. در این نسخه پلاگین Kotlin Android حذف شده و تنظیمات طبق AGP 9 اصلاح شده است. جزئیات در فایل `GITHUB_AGP9_KOTLIN_FIX.md` قرار دارد.

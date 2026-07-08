@@ -92,3 +92,7 @@ AbdolahiCementApp-apks
 ```text
 GITHUB_APK_BUILD.md
 ```
+
+## رفع خطای AGP 9 / Kotlin در GitHub Actions
+
+این نسخه برای Android Gradle Plugin 9 اصلاح شده است. پلاگین قدیمی `org.jetbrains.kotlin.android` حذف شده و برای Room از `com.android.legacy-kapt` استفاده می‌شود. جزئیات در `GITHUB_AGP9_KOTLIN_FIX.md` آمده است.
